@@ -1,0 +1,16 @@
+{
+ "statement": [
+  {
+   "action": [
+    "trocket:DescribeRoleList",
+    "trocket:DescribeInstance",
+    "trocket:DescribeTopicList",
+    "trocket:DescribeFusionInstanceList",
+    "trocket:DescribeInternalServiceIp"
+   ],
+   "effect": "allow",
+   "resource": "*"
+  }
+ ],
+ "version": "2.0"
+}

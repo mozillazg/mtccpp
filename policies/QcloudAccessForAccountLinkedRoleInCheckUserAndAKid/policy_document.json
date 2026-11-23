@@ -1,0 +1,14 @@
+{
+ "statement": [
+  {
+   "action": [
+    "cam:ListAccessKeys",
+    "cam:ListAccounts",
+    "cam:GetUser"
+   ],
+   "effect": "allow",
+   "resource": "*"
+  }
+ ],
+ "version": "2.0"
+}
