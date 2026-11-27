@@ -201,7 +201,9 @@
     "tione:DeletePrivateLink",
     "tione:DescribePrivateLinkList",
     "tione:DescribeBillingHealthCheckItems",
-    "tione:DescribeSmartRouterTemplate"
+    "tione:DescribeSmartRouterTemplate",
+    "tione:DescribeLogDeliveryConfig",
+    "tione:ModifyLogDeliveryConfig"
    ],
    "effect": "allow",
    "resource": "*"

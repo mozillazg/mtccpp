@@ -4,7 +4,10 @@
    "action": [
     "im:Describe*",
     "im:CheckIfIMNewUser",
-    "im:UpdateNewUserStep"
+    "im:UpdateNewUserStep",
+    "im:Search*",
+    "im:Query*",
+    "im:Get*"
    ],
    "effect": "allow",
    "resource": "*"

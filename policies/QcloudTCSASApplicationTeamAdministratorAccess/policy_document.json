@@ -66,7 +66,14 @@
     "tcsas:QueryMNPMerchantInfo",
     "tcsas:UnbindPaymentMerchant",
     "tcsas:DescribeMNPPaymentApprovalInfo",
-    "tcsas:DescribeMNPApprovalDetail"
+    "tcsas:DescribeMNPApprovalDetail",
+    "tcsas:DescribeAppUsageAnalysisTrendChart",
+    "tcsas:DescribeAppReportOverviewData",
+    "tcsas:DescribeAppReportOverviewTrendChart",
+    "tcsas:DescribeAppReportDetailedData",
+    "tcsas:DescribeAppDeviceRanking",
+    "tcsas:DescribeAppAdvertChart",
+    "tcsas:DescribeApplicationUsageAnalysis"
    ],
    "effect": "allow",
    "resource": "*"

@@ -96,7 +96,14 @@
     "tcsas:DescribeMNPVersionAuditList",
     "tcsas:DescribeMNPVersionAuditDetail",
     "tcsas:DescribeMNGVersionAuditList",
-    "tcsas:DescribeMNGVersionAuditDetail"
+    "tcsas:DescribeMNGVersionAuditDetail",
+    "tcsas:DescribeAppUsageAnalysisTrendChart",
+    "tcsas:DescribeAppReportOverviewData",
+    "tcsas:DescribeAppReportOverviewTrendChart",
+    "tcsas:DescribeAppReportDetailedData",
+    "tcsas:DescribeAppDeviceRanking",
+    "tcsas:DescribeAppAdvertChart",
+    "tcsas:DescribeApplicationUsageAnalysis"
    ],
    "effect": "allow",
    "resource": "*"

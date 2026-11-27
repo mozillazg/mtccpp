@@ -3,7 +3,8 @@
   {
    "action": [
     "dataagent:*",
-    "cam:ListMaskedSubAccounts"
+    "cam:ListMaskedSubAccounts",
+    "bdai:GetReportFrontEndEvent"
    ],
    "condition": {
     "numeric_equal": {

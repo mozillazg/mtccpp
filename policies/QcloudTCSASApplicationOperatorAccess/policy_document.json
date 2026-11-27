@@ -39,7 +39,14 @@
     "tcsas:DescribeAPPDataDetailLineChart",
     "tcsas:DescribeApplicationConfigInfos",
     "tcsas:QueryMNPMerchantInfo",
-    "tcsas:DescribeMNPPaymentApprovalInfo"
+    "tcsas:DescribeMNPPaymentApprovalInfo",
+    "tcsas:DescribeAppUsageAnalysisTrendChart",
+    "tcsas:DescribeAppReportOverviewData",
+    "tcsas:DescribeAppReportOverviewTrendChart",
+    "tcsas:DescribeAppReportDetailedData",
+    "tcsas:DescribeAppDeviceRanking",
+    "tcsas:DescribeAppAdvertChart",
+    "tcsas:DescribeApplicationUsageAnalysis"
    ],
    "effect": "allow",
    "resource": "*"

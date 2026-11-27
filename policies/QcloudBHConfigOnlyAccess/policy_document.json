@@ -191,7 +191,9 @@
     "bh:DescribeAccountList",
     "bh:ImportAssetAccount",
     "bh:DeleteAssetAccounts",
-    "bh:CreateAssetAccounts"
+    "bh:CreateAssetAccounts",
+    "bh:DescribeDeviceFingerprints",
+    "bh:DeleteDeviceFingerprints"
    ],
    "effect": "allow",
    "resource": [
