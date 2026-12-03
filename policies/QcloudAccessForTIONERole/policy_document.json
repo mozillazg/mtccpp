@@ -172,7 +172,8 @@
     "tione:DescribeNotebookWorker",
     "tione:StopNotebookWorker",
     "tione:DeleteNotebookWorker",
-    "tcr:DescribeInstances"
+    "tcr:DescribeInstances",
+    "cos:CreateSession"
    ],
    "effect": "allow",
    "resource": "*"

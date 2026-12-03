@@ -16,7 +16,9 @@
     "goosefs:RegisterGooseFSClient",
     "goosefs:DeregisterGooseFSClient",
     "goosefs:DescribeGooseFSServiceInNode",
-    "goosefs:DescribeClusterMonitorReportUrl"
+    "goosefs:DescribeClusterMonitorReportUrl",
+    "goosefs:DescribeFileSystemById",
+    "goosefs:MountMultipleStorageFileSystem"
    ],
    "effect": "allow",
    "resource": "*"

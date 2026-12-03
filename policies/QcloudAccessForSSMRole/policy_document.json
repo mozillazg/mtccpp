@@ -75,7 +75,11 @@
     "dcdb:DescribeDatabases",
     "dcdb:DescribeDatabaseObjects",
     "dcdb:DescribeDatabaseTable",
-    "cdb:UpdateAccountSecret"
+    "cdb:UpdateAccountSecret",
+    "organization:DescribeOrganization",
+    "organization:DescribeOrganizationMembers",
+    "organization:ListOrgServiceAssignMember",
+    "organization:CreateOrgMemberProductServiceRole"
    ],
    "effect": "allow",
    "resource": "*"

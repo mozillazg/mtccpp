@@ -18,7 +18,6 @@
     "tag:DescribeTagValues",
     "tag:GetTags",
     "cam:ListUsers",
-    "cam:AttachRolePolicy",
     "cam:GetRole",
     "cam:ListAttachedRolePolicies"
    ],

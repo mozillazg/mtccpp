@@ -241,7 +241,17 @@
     "es:DescribeServerlessInstances",
     "cynosdb:DescribeSlaveZones",
     "cvm:RepairTaskControl",
-    "cvm:SwitchParameterRenewRemoteDisks"
+    "cvm:SwitchParameterRenewRemoteDisks",
+    "tke:CreateNodePool",
+    "tke:DescribeNodePools",
+    "tke:DescribeGPUInfo",
+    "tke:DescribeZoneInstanceConfigInfos",
+    "tke:ModifyClusterMachine",
+    "tke:DescribeClusterMachines",
+    "tke:SwitchParameterRenewNativeNode",
+    "tat:DescribeAutomationAgentStatus",
+    "tat:RunCommand",
+    "tat:DescribeInvocationTasks"
    ],
    "effect": "allow",
    "resource": "*"
@@ -259,7 +269,8 @@
   {
    "action": [
     "tke:DeleteCluster",
-    "tke:DeleteClusterInstances"
+    "tke:DeleteClusterInstances",
+    "tke:DeleteClusterMachines"
    ],
    "condition": {
     "string_equal": {

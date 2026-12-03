@@ -21,7 +21,8 @@
     "cls:DescribeCloudProductLogTasks",
     "cls:CreateCloudProductLogTask",
     "cls:ModifyCloudProductLogTask",
-    "cls:DeleteCloudProductLogTask"
+    "cls:DeleteCloudProductLogTask",
+    "tse:DescribeSREInstanceAccessAddress"
    ],
    "effect": "allow",
    "resource": "*"
