@@ -479,7 +479,9 @@
     "clb:DescribeListeners",
     "clb:DescribeLoadBalancers",
     "cdwdoris:RefreshTCCCatalog",
-    "cdwdoris:SyncTCCCatalogs"
+    "cdwdoris:SyncTCCCatalogs",
+    "es:GetTextEmbedding",
+    "es:RunRerank"
    ],
    "effect": "allow",
    "resource": [

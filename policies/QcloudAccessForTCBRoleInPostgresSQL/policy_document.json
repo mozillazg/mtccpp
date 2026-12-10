@@ -15,7 +15,14 @@
     "postgres:RestoreDBInstanceObjects",
     "postgres:DescribeTasks",
     "postgres:DescribeDBInstanceParameters",
-    "postgres:ModifyBackupPlan"
+    "postgres:ModifyBackupPlan",
+    "postgres:DescribeBaseBackups",
+    "postgres:DescribeBackupPlans",
+    "postgres:DescribeAvailableRecoveryTime",
+    "postgres:DescribeDBVersions",
+    "postgres:UpgradeDBInstanceKernelVersion",
+    "postgres:ModifySwitchTimePeriod",
+    "postgres:RestartDBInstance"
    ],
    "effect": "allow",
    "resource": "*"

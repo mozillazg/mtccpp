@@ -186,7 +186,9 @@
     "cvm:CreateSecurityGroup",
     "cvm:CreateSecurityGroupWithPolicies",
     "cvm:DeleteSecurityGroup",
-    "vpc:ModifyNetworkInterfaceQos"
+    "vpc:ModifyNetworkInterfaceQos",
+    "cvm:ModifySecurityGroupAttributes",
+    "vpc:ModifySecurityGroupAttribute"
    ],
    "effect": "allow",
    "resource": "*"

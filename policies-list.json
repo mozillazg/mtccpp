@@ -1917,7 +1917,7 @@
   "PolicyName": "QcloudAccessForTKERole",
   "ServiceType": "cooperator",
   "Type": 2,
-  "UpdateTime": "2026-11-17 19:17:18"
+  "UpdateTime": "2026-12-10 19:20:01"
  },
  {
   "AddTime": "2018-12-17 21:19:39",
@@ -2061,7 +2061,7 @@
   "PolicyName": "QcloudAccessForTIONERole",
   "ServiceType": "cooperator",
   "Type": 2,
-  "UpdateTime": "2026-12-03 19:09:34"
+  "UpdateTime": "2026-12-10 19:20:02"
  },
  {
   "AddTime": "2019-02-18 10:24:09",
@@ -4089,7 +4089,7 @@
   "PolicyName": "QcloudAccessForWeDataRole",
   "ServiceType": "cooperator",
   "Type": 2,
-  "UpdateTime": "2026-11-17 19:17:22"
+  "UpdateTime": "2026-12-10 19:20:04"
  },
  {
   "AddTime": "2020-06-01 10:38:07",
@@ -6465,7 +6465,7 @@
   "PolicyName": "QcloudAccessForCWPRoleInVulnerabilityRepair",
   "ServiceType": "cooperator",
   "Type": 2,
-  "UpdateTime": "2024-08-29 22:03:36"
+  "UpdateTime": "2026-12-10 19:20:10"
  },
  {
   "AddTime": "2021-10-12 16:52:08",
@@ -12309,7 +12309,7 @@
   "PolicyName": "QcloudCamSubaccountsAuthorizeWorkorderRoleFullAccess",
   "ServiceType": "cam",
   "Type": 2,
-  "UpdateTime": "2026-08-24 15:50:24"
+  "UpdateTime": "2026-12-10 19:20:14"
  },
  {
   "AddTime": "2026-09-03 16:49:03",
@@ -12345,7 +12345,7 @@
   "PolicyName": "QcloudAccessForTCBRoleInPostgresSQL",
   "ServiceType": "tcb",
   "Type": 2,
-  "UpdateTime": "2026-10-13 14:54:13"
+  "UpdateTime": "2026-12-10 19:20:15"
  },
  {
   "AddTime": "2026-11-17 10:28:38",

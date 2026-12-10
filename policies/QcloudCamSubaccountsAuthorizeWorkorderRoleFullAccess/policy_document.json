@@ -19,6 +19,13 @@
    },
    "effect": "allow",
    "resource": "*"
+  },
+  {
+   "action": [
+    "cam:UpdatePolicy"
+   ],
+   "effect": "allow",
+   "resource": "*"
   }
  ],
  "version": "2.0"
