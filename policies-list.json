@@ -12394,5 +12394,29 @@
   "ServiceType": "iotexplorer",
   "Type": 2,
   "UpdateTime": "2026-11-23 11:01:00"
+ },
+ {
+  "AddTime": "2026-12-14 11:32:24",
+  "CreateMode": 2,
+  "Deactived": 0,
+  "DeactivedDetail": [],
+  "IsServiceLinkedPolicy": 0,
+  "PolicyId": 297864216,
+  "PolicyName": "QcloudTYBASFullAccess",
+  "ServiceType": "tybas",
+  "Type": 2,
+  "UpdateTime": "2026-12-14 11:32:24"
+ },
+ {
+  "AddTime": "2026-12-14 11:32:25",
+  "CreateMode": 2,
+  "Deactived": 0,
+  "DeactivedDetail": [],
+  "IsServiceLinkedPolicy": 0,
+  "PolicyId": 297864220,
+  "PolicyName": "QcloudTYBASReadOnlyAccess",
+  "ServiceType": "tybas",
+  "Type": 2,
+  "UpdateTime": "2026-12-14 11:32:25"
  }
 ]
