@@ -3069,7 +3069,7 @@
   "PolicyName": "QcloudAccessForCFWRole",
   "ServiceType": "cooperator",
   "Type": 2,
-  "UpdateTime": "2026-06-23 19:24:15"
+  "UpdateTime": "2026-12-17 19:25:30"
  },
  {
   "AddTime": "2019-10-28 16:16:55",
@@ -4089,7 +4089,7 @@
   "PolicyName": "QcloudAccessForWeDataRole",
   "ServiceType": "cooperator",
   "Type": 2,
-  "UpdateTime": "2026-12-10 19:20:04"
+  "UpdateTime": "2026-12-17 19:25:32"
  },
  {
   "AddTime": "2020-06-01 10:38:07",
@@ -9441,7 +9441,7 @@
   "PolicyName": "QcloudAccessForTIONERoleInGoosefs",
   "ServiceType": "tione",
   "Type": 2,
-  "UpdateTime": "2026-12-03 19:09:41"
+  "UpdateTime": "2026-12-17 19:25:41"
  },
  {
   "AddTime": "2024-06-27 21:13:40",
@@ -12276,6 +12276,30 @@
   "UpdateTime": "2026-07-29 09:19:07"
  },
  {
+  "AddTime": "2026-08-03 11:51:41",
+  "CreateMode": 2,
+  "Deactived": 0,
+  "DeactivedDetail": [],
+  "IsServiceLinkedPolicy": 0,
+  "PolicyId": 281358599,
+  "PolicyName": "QcloudDatabuddyFullAccess",
+  "ServiceType": "databuddy",
+  "Type": 2,
+  "UpdateTime": "2026-08-03 11:51:41"
+ },
+ {
+  "AddTime": "2026-08-03 11:51:42",
+  "CreateMode": 2,
+  "Deactived": 0,
+  "DeactivedDetail": [],
+  "IsServiceLinkedPolicy": 0,
+  "PolicyId": 281358601,
+  "PolicyName": "QcloudDatabuddyReadOnlyAccess",
+  "ServiceType": "databuddy",
+  "Type": 2,
+  "UpdateTime": "2026-08-03 11:51:42"
+ },
+ {
   "AddTime": "2026-08-04 11:42:55",
   "CreateMode": 2,
   "Deactived": 0,
@@ -12322,6 +12346,18 @@
   "ServiceType": "tcr",
   "Type": 2,
   "UpdateTime": "2026-09-03 16:49:03"
+ },
+ {
+  "AddTime": "2026-09-17 11:20:21",
+  "CreateMode": 2,
+  "Deactived": 0,
+  "DeactivedDetail": [],
+  "IsServiceLinkedPolicy": 0,
+  "PolicyId": 286713245,
+  "PolicyName": "QcloudDataBuddyComputeBy",
+  "ServiceType": "databuddy",
+  "Type": 2,
+  "UpdateTime": "2026-11-26 19:05:49"
  },
  {
   "AddTime": "2026-10-13 14:07:12",

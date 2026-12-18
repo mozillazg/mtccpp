@@ -1,0 +1,12 @@
+{
+ "statement": [
+  {
+   "action": [
+    "databuddy:*"
+   ],
+   "effect": "allow",
+   "resource": "*"
+  }
+ ],
+ "version": "2.0"
+}

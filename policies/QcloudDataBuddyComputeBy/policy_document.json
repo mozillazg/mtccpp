@@ -1,0 +1,41 @@
+{
+ "statement": [
+  {
+   "action": [
+    "cam:PassRole"
+   ],
+   "condition": {
+    "string_equal": {
+     "qcs:passed_to_service": [
+      "wedata.cloud.tencent.com"
+     ]
+    }
+   },
+   "effect": "allow",
+   "resource": [
+    "*"
+   ]
+  },
+  {
+   "action": [
+    "finance:trade"
+   ],
+   "effect": "allow",
+   "resource": [
+    "qcs::dlc:::*",
+    "qcs::wedata:::*",
+    "qcs::databuddy:::*"
+   ]
+  },
+  {
+   "action": [
+    "dlc:CreateDataEngine"
+   ],
+   "effect": "allow",
+   "resource": [
+    "*"
+   ]
+  }
+ ],
+ "version": "2.0"
+}

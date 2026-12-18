@@ -481,7 +481,10 @@
     "cdwdoris:RefreshTCCCatalog",
     "cdwdoris:SyncTCCCatalogs",
     "es:GetTextEmbedding",
-    "es:RunRerank"
+    "es:RunRerank",
+    "cls:DescribeCloudProductLogTasks",
+    "cls:CreateCloudProductLogTask",
+    "cls:DeleteCloudProductLogTask"
    ],
    "effect": "allow",
    "resource": [

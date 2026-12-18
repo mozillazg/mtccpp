@@ -315,7 +315,12 @@
     "cdwch:ModifySecurityGroups",
     "tag:DescribeResourcesByTags",
     "region:DescribeRegions",
-    "tat:DescribeInvocations"
+    "tat:DescribeInvocations",
+    "clb:CreateListener",
+    "clb:DeleteListener",
+    "clb:DescribeTaskStatus",
+    "vpc:ModifyVpcEndPointAttribute",
+    "vpc:ModifyNetworkInterface"
    ],
    "effect": "allow",
    "resource": "*"

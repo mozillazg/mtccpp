@@ -18,7 +18,9 @@
     "goosefs:DescribeGooseFSServiceInNode",
     "goosefs:DescribeClusterMonitorReportUrl",
     "goosefs:DescribeFileSystemById",
-    "goosefs:MountMultipleStorageFileSystem"
+    "goosefs:MountMultipleStorageFileSystem",
+    "goosefs:DescribeClusterGroups",
+    "goosefs:DescribeClusterConfig"
    ],
    "effect": "allow",
    "resource": "*"
