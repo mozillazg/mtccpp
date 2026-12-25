@@ -145,7 +145,6 @@
     "cvm:DescribeInstanceDiskSpecifications",
     "cam:PassRole",
     "cvm:ModifyInstancesChargeType",
-    "tat:RunCommand",
     "tat:DescribeInvocationTasks",
     "tat:DescribeAutomationAgentStatus",
     "alb:CreateLoadBalancer",

@@ -251,7 +251,10 @@
     "tke:SwitchParameterRenewNativeNode",
     "tat:DescribeAutomationAgentStatus",
     "tat:RunCommand",
-    "tat:DescribeInvocationTasks"
+    "tat:DescribeInvocationTasks",
+    "cos:GetObject",
+    "cos:HeadObject",
+    "tccatalog:DescribeAccelerationSpaces"
    ],
    "effect": "allow",
    "resource": "*"

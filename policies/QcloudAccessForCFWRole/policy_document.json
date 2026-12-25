@@ -320,7 +320,12 @@
     "clb:DeleteListener",
     "clb:DescribeTaskStatus",
     "vpc:ModifyVpcEndPointAttribute",
-    "vpc:ModifyNetworkInterface"
+    "vpc:ModifyNetworkInterface",
+    "waf:DescribeTopics",
+    "waf:SearchLog",
+    "waf:DescribeObjects",
+    "waf:DescribeDomains",
+    "waf:DescribeInstances"
    ],
    "effect": "allow",
    "resource": "*"
