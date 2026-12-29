@@ -12454,5 +12454,17 @@
   "ServiceType": "tybas",
   "Type": 2,
   "UpdateTime": "2026-12-14 11:32:25"
+ },
+ {
+  "AddTime": "2026-12-29 10:43:36",
+  "CreateMode": 2,
+  "Deactived": 0,
+  "DeactivedDetail": [],
+  "IsServiceLinkedPolicy": 0,
+  "PolicyId": 299786935,
+  "PolicyName": "QcloudTCHouseModelReadOnlyAccess",
+  "ServiceType": "tchousex",
+  "Type": 2,
+  "UpdateTime": "2026-12-29 10:43:36"
  }
 ]

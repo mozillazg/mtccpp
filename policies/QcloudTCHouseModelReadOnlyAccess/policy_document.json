@@ -1,0 +1,31 @@
+{
+ "statement": [
+  {
+   "action": [
+    "tchousex:DescribeModelTryoutQuota",
+    "tchousex:DescribeRecommendedModels",
+    "tchousex:DescribeCurrentUserAdmin",
+    "tchousex:DescribeApiKeyConsumers",
+    "tchousex:DescribeApiKeyValue",
+    "tchousex:DescribeApiKeys",
+    "tchousex:DescribeEndpointDetail",
+    "tchousex:DescribeEndpointGrants",
+    "tchousex:DescribeEndpointMonitor",
+    "tchousex:DescribeModelEndpoints",
+    "tchousex:DescribeModelInstances",
+    "tchousex:DescribeModelServicesV2",
+    "tchousex:DescribeModelUsageDetails",
+    "tchousex:DescribeModelUsageStatistics",
+    "tchousex:DescribeModels",
+    "tchousex:DescribeAIGatewaySupportedModels",
+    "tchousex:DescribeModelWhitelist",
+    "tchousex:DescribeModelUsageRanks",
+    "tchousex:DescribeAIFunctionScenarioDemos",
+    "tokenhub:DescribeModelEndpointList"
+   ],
+   "effect": "allow",
+   "resource": "*"
+  }
+ ],
+ "version": "2.0"
+}
