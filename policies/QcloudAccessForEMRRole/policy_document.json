@@ -254,7 +254,22 @@
     "tat:DescribeInvocationTasks",
     "cos:GetObject",
     "cos:HeadObject",
-    "tccatalog:DescribeAccelerationSpaces"
+    "tccatalog:DescribeAccelerationSpaces",
+    "es:DescribeServerlessSpaceUser",
+    "es:DeleteServerlessInstance",
+    "es:CreateCollector",
+    "es:UpdateCollector",
+    "es:DeleteCollector",
+    "es:DescribeCollectors",
+    "monitor:DescribePrometheusAgentInstances",
+    "monitor:DescribePrometheusClusterAgents",
+    "monitor:CreatePrometheusClusterAgent",
+    "monitor:DeletePrometheusClusterAgent",
+    "monitor:DescribePrometheusConfig",
+    "monitor:CreatePrometheusConfig",
+    "monitor:ModifyPrometheusConfig",
+    "monitor:DeletePrometheusConfig",
+    "monitor:UpdateExporterIntegration"
    ],
    "effect": "allow",
    "resource": "*"

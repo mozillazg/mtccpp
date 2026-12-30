@@ -187,7 +187,8 @@
     "cvm:DeleteSecurityGroup",
     "vpc:ModifyNetworkInterfaceQos",
     "cvm:ModifySecurityGroupAttributes",
-    "vpc:ModifySecurityGroupAttribute"
+    "vpc:ModifySecurityGroupAttribute",
+    "tke:StopEKSPod"
    ],
    "effect": "allow",
    "resource": "*"

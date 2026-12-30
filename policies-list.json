@@ -1605,7 +1605,7 @@
   "PolicyName": "QcloudAccessForEMRRole",
   "ServiceType": "cooperator",
   "Type": 2,
-  "UpdateTime": "2026-12-24 19:09:53"
+  "UpdateTime": "2026-12-29 19:11:22"
  },
  {
   "AddTime": "2018-09-03 11:29:08",
@@ -1917,7 +1917,7 @@
   "PolicyName": "QcloudAccessForTKERole",
   "ServiceType": "cooperator",
   "Type": 2,
-  "UpdateTime": "2026-12-24 19:09:55"
+  "UpdateTime": "2026-12-29 19:11:24"
  },
  {
   "AddTime": "2018-12-17 21:19:39",
@@ -6033,7 +6033,7 @@
   "PolicyName": "QcloudRUMFullAccess",
   "ServiceType": "rum",
   "Type": 2,
-  "UpdateTime": "2026-11-05 19:11:40"
+  "UpdateTime": "2026-12-29 19:11:26"
  },
  {
   "AddTime": "2021-06-24 15:37:57",
@@ -6045,7 +6045,7 @@
   "PolicyName": "QcloudRUMReadOnlyAccess",
   "ServiceType": "rum",
   "Type": 2,
-  "UpdateTime": "2026-11-05 19:11:41"
+  "UpdateTime": "2026-12-29 19:11:27"
  },
  {
   "AddTime": "2021-06-28 19:11:09",
@@ -11445,7 +11445,7 @@
   "PolicyName": "QcloudACCFullAccess",
   "ServiceType": "acc",
   "Type": 2,
-  "UpdateTime": "2025-12-15 11:19:14"
+  "UpdateTime": "2026-12-29 19:11:33"
  },
  {
   "AddTime": "2025-12-15 11:19:15",
@@ -11457,7 +11457,7 @@
   "PolicyName": "QcloudACCReadOnlyAccess",
   "ServiceType": "acc",
   "Type": 2,
-  "UpdateTime": "2025-12-15 11:19:15"
+  "UpdateTime": "2026-12-29 19:11:34"
  },
  {
   "AddTime": "2025-12-15 18:15:17",
@@ -12466,5 +12466,17 @@
   "ServiceType": "tchousex",
   "Type": 2,
   "UpdateTime": "2026-12-29 10:43:36"
+ },
+ {
+  "AddTime": "2026-12-29 14:10:37",
+  "CreateMode": 2,
+  "Deactived": 0,
+  "DeactivedDetail": [],
+  "IsServiceLinkedPolicy": 0,
+  "PolicyId": 299812090,
+  "PolicyName": "QcloudTCHouseModelFullAccess",
+  "ServiceType": "tchousex",
+  "Type": 2,
+  "UpdateTime": "2026-12-29 14:10:37"
  }
 ]
